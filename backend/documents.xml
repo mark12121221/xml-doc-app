@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documents generatedAt="2026-02-13">
+
+  <document id="DOC-0001">
+    <title>Dokumenta nosaukums 1</title>
+    <description>Apraksts par dokumentu #1 (testa dati).</description>
+    <responsibleUnit>Vadība</responsibleUnit>
+    <createdAt>2023-02-11</createdAt>
+    <url>https://example.com/docs/1</url>
+    <fileType>docx</fileType>
+    <readingMinutes>17</readingMinutes>
+    <importance>zems</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0002">
+    <title>Dokumenta nosaukums 2</title>
+    <description>Apraksts par dokumentu #2 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-09-30</createdAt>
+    <url>https://example.com/docs/2</url>
+    <fileType>pptx</fileType>
+    <readingMinutes>39</readingMinutes>
+    <importance>augsts</importance>
+    <category>iekšējs</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0003">
+    <title>Dokumenta nosaukums 3</title>
+    <description>Apraksts par dokumentu #3 (testa dati).</description>
+    <responsibleUnit>Vadība</responsibleUnit>
+    <createdAt>2025-01-28</createdAt>
+    <url>https://example.com/docs/3</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>21</readingMinutes>
+    <importance>vidējs</importance>
+    <category>iekšējs</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0004">
+    <title>Dokumenta nosaukums 4</title>
+    <description>Apraksts par dokumentu #4 (testa dati).</description>
+    <responsibleUnit>HR</responsibleUnit>
+    <createdAt>2025-02-07</createdAt>
+    <url>https://example.com/docs/4</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>22</readingMinutes>
+    <importance>vidējs</importance>
+    <category>iekšējs</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0005">
+    <title>Dokumenta nosaukums 5</title>
+    <description>Apraksts par dokumentu #5 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-05-19</createdAt>
+    <url>https://example.com/docs/5</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>36</readingMinutes>
+    <importance>zems</importance>
+    <category>ierobežotas pieejamības</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0006">
+    <title>Dokumenta nosaukums 6</title>
+    <description>Apraksts par dokumentu #6 (testa dati).</description>
+    <responsibleUnit>Juridiskā nodaļa</responsibleUnit>
+    <createdAt>2025-08-20</createdAt>
+    <url>https://example.com/docs/6</url>
+    <fileType>pptx</fileType>
+    <readingMinutes>29</readingMinutes>
+    <importance>augsts</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0007">
+    <title>Dokumenta nosaukums 7</title>
+    <description>Apraksts par dokumentu #7 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-04-14</createdAt>
+    <url>https://example.com/docs/7</url>
+    <fileType>docx</fileType>
+    <readingMinutes>20</readingMinutes>
+    <importance>vidējs</importance>
+    <category>iekšējs</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0008">
+    <title>Dokumenta nosaukums 8</title>
+    <description>Apraksts par dokumentu #8 (testa dati).</description>
+    <responsibleUnit>Juridiskā nodaļa</responsibleUnit>
+    <createdAt>2024-05-14</createdAt>
+    <url>https://example.com/docs/8</url>
+    <fileType>txt</fileType>
+    <readingMinutes>41</readingMinutes>
+    <importance>augsts</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0009">
+    <title>Dokumenta nosaukums 9</title>
+    <description>Apraksts par dokumentu #9 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-08-13</createdAt>
+    <url>https://example.com/docs/9</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>40</readingMinutes>
+    <importance>zems</importance>
+    <category>publisks</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0010">
+    <title>Dokumenta nosaukums 10</title>
+    <description>Apraksts par dokumentu #10 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-08-04</createdAt>
+    <url>https://example.com/docs/10</url>
+    <fileType>pdf</fileType>
+    <readingMinutes>27</readingMinutes>
+    <importance>augsts</importance>
+    <category>konfidenciāls</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0011">
+    <title>Dokumenta nosaukums 11</title>
+    <description>Apraksts par dokumentu #11 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2024-10-09</createdAt>
+    <url>https://example.com/docs/11</url>
+    <fileType>docx</fileType>
+    <readingMinutes>24</readingMinutes>
+    <importance>zems</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0012">
+    <title>Dokumenta nosaukums 12</title>
+    <description>Apraksts par dokumentu #12 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2025-01-12</createdAt>
+    <url>https://example.com/docs/12</url>
+    <fileType>txt</fileType>
+    <readingMinutes>5</readingMinutes>
+    <importance>augsts</importance>
+    <category>iekšējs</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0013">
+    <title>Dokumenta nosaukums 13</title>
+    <description>Apraksts par dokumentu #13 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2025-06-10</createdAt>
+    <url>https://example.com/docs/13</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>34</readingMinutes>
+    <importance>zems</importance>
+    <category>publisks</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0014">
+    <title>Dokumenta nosaukums 14</title>
+    <description>Apraksts par dokumentu #14 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2023-07-01</createdAt>
+    <url>https://example.com/docs/14</url>
+    <fileType>pdf</fileType>
+    <readingMinutes>7</readingMinutes>
+    <importance>augsts</importance>
+    <category>publisks</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0015">
+    <title>Dokumenta nosaukums 15</title>
+    <description>Apraksts par dokumentu #15 (testa dati).</description>
+    <responsibleUnit>Juridiskā nodaļa</responsibleUnit>
+    <createdAt>2023-05-10</createdAt>
+    <url>https://example.com/docs/15</url>
+    <fileType>txt</fileType>
+    <readingMinutes>16</readingMinutes>
+    <importance>zems</importance>
+    <category>iekšējs</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0016">
+    <title>Dokumenta nosaukums 16</title>
+    <description>Apraksts par dokumentu #16 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-07-14</createdAt>
+    <url>https://example.com/docs/16</url>
+    <fileType>docx</fileType>
+    <readingMinutes>40</readingMinutes>
+    <importance>augsts</importance>
+    <category>publisks</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0017">
+    <title>Dokumenta nosaukums 17</title>
+    <description>Apraksts par dokumentu #17 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2024-12-27</createdAt>
+    <url>https://example.com/docs/17</url>
+    <fileType>xlsx</fileType>
+    <readingMinutes>37</readingMinutes>
+    <importance>vidējs</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0018">
+    <title>Dokumenta nosaukums 18</title>
+    <description>Apraksts par dokumentu #18 (testa dati).</description>
+    <responsibleUnit>Juridiskā nodaļa</responsibleUnit>
+    <createdAt>2024-09-08</createdAt>
+    <url>https://example.com/docs/18</url>
+    <fileType>pdf</fileType>
+    <readingMinutes>27</readingMinutes>
+    <importance>kritisks</importance>
+    <category>iekšējs</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0019">
+    <title>Dokumenta nosaukums 19</title>
+    <description>Apraksts par dokumentu #19 (testa dati).</description>
+    <responsibleUnit>Vadība</responsibleUnit>
+    <createdAt>2025-07-27</createdAt>
+    <url>https://example.com/docs/19</url>
+    <fileType>docx</fileType>
+    <readingMinutes>41</readingMinutes>
+    <importance>zems</importance>
+    <category>publisks</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0020">
+    <title>Dokumenta nosaukums 20</title>
+    <description>Apraksts par dokumentu #20 (testa dati).</description>
+    <responsibleUnit>Finanšu nodaļa</responsibleUnit>
+    <createdAt>2023-04-25</createdAt>
+    <url>https://example.com/docs/20</url>
+    <fileType>txt</fileType>
+    <readingMinutes>34</readingMinutes>
+    <importance>augsts</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0021">
+    <title>Dokumenta nosaukums 21</title>
+    <description>Apraksts par dokumentu #21 (testa dati).</description>
+    <responsibleUnit>HR</responsibleUnit>
+    <createdAt>2025-05-19</createdAt>
+    <url>https://example.com/docs/21</url>
+    <fileType>pptx</fileType>
+    <readingMinutes>22</readingMinutes>
+    <importance>augsts</importance>
+    <category>konfidenciāls</category>
+    <isActive>nē</isActive>
+  </document>
+
+  <document id="DOC-0022">
+    <title>Dokumenta nosaukums 22</title>
+    <description>Apraksts par dokumentu #22 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2025-05-11</createdAt>
+    <url>https://example.com/docs/22</url>
+    <fileType>pptx</fileType>
+    <readingMinutes>23</readingMinutes>
+    <importance>zems</importance>
+    <category>publisks</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0023">
+    <title>Dokumenta nosaukums 23</title>
+    <description>Apraksts par dokumentu #23 (testa dati).</description>
+    <responsibleUnit>HR</responsibleUnit>
+    <createdAt>2025-10-20</createdAt>
+    <url>https://example.com/docs/23</url>
+    <fileType>docx</fileType>
+    <readingMinutes>8</readingMinutes>
+    <importance>kritisks</importance>
+    <category>publisks</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0024">
+    <title>Dokumenta nosaukums 24</title>
+    <description>Apraksts par dokumentu #24 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2025-01-25</createdAt>
+    <url>https://example.com/docs/24</url>
+    <fileType>docx</fileType>
+    <readingMinutes>35</readingMinutes>
+    <importance>kritisks</importance>
+    <category>konfidenciāls</category>
+    <isActive>jā</isActive>
+  </document>
+
+  <document id="DOC-0025">
+    <title>Dokumenta nosaukums 25</title>
+    <description>Apraksts par dokumentu #25 (testa dati).</description>
+    <responsibleUnit>IT departaments</responsibleUnit>
+    <createdAt>2023-10-24</createdAt>
+    <url>https://example.com/docs/25</url>
+    <fileType>docx</fileType>
+    <readingMinutes>41</readingMinutes>
+    <importance>augsts</importance>
+    <category>publisks</category>
+    <isActive>jā</isActive>
+  </document>
+</documents>
